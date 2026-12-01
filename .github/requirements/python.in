@@ -1,2 +1,2 @@
-coverage==7.16.2
+coverage==7.17.5
 pyserial==3.5
